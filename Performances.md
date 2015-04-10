@@ -23,3 +23,11 @@ HRP-2
     Geometry = 	6.53944 us
     Kinematics = 	8.2317 us
 
+Tests realized on the following platform:
+* Ubuntu 12.04.5 LTS
+* Kernel Linux 3.13.0-39-generic
+* gcc version 4.6.3
+* RELEASE mode
+* Flags: -pedantic -Wno-long-long -Wall -Wextra -Wcast-align -Wcast-qual -Wformat -Wwrite-strings -Wconversion -O3 -DNDEBUG  
+* Intel (R) Core(TM)2 CPU E7500  @ 2.93GHz CPU Family 6 Model 23
+* Pinocchio commit edda8fa827cfb6684202f84565fd340712d6460b
