@@ -1,10 +1,12 @@
 Welcome to pinocchio Wiki !
 ===========================
 
-Pinocchio is a fast and efficient C++ library to compute rigid body dynamics developed at LAAS-CNRS, in the Gepetto Team.
-The model mathematical formulation relies on the spatial algebra proposed by Featherstone, but uses meta-programming when needed for fast computation. 
+Pinocchio is a fast and efficient C++ library to compute Rigid Body dynamics developed at LAAS-CNRS, in the Gepetto Team (http://projects.laas.fr/gepetto).
+The model mathematical formulations rely on the spatial algebra proposed by Featherstone, but use meta-programming when needed for fast and efficient computations. 
 
-The model currently read by Pinocchio are URDF files. But this is used to create intermediate C++ models.
+The model can be defined throw URDF, Lua files or directly in C++.
+
+Pinocchio comes along with a Python biding allowing an efficient way to for prototyping.
 
 Performances
 ============
