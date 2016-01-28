@@ -6,12 +6,12 @@ The model mathematical formulations rely on the spatial algebra proposed by Feat
 
 The model can be defined throw URDF, Lua files or directly in C++.
 
-Pinocchio comes along with a Python biding allowing an efficient way to for prototyping.
+Pinocchio comes along with a Python binding allowing an efficient way to prototype algorithm.
 
 Performances
 ============
 We have a generic humanoid model initialed proposed by Tokyo University to test our algorithms.
-See [here] for more details.
+See https://github.com/stack-of-tasks/pinocchio/wiki/Performances for more details.
 
 
 Continuous integration
