@@ -16,5 +16,5 @@ See [here] for more details.
 
 Continuous integration
 ======================
-Pinocchio is currently using Travis to test and validate the modifications.
+Pinocchio uses Travis to test and validate the modifications.
 The system is currently validated on 12.04 LTS, 14.04 LTS and Mac OS X 10.8 and later.
