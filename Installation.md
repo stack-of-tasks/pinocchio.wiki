@@ -1,3 +1,19 @@
+    # Contents
+     - [Specification](#specification) 
+     - [Dependencies Title](#dependencies-title) 
+
+    ## Specification
+    Example text blah. Example text blah. Example text blah. Example text blah. 
+Example text blah. Example text blah. Example text blah. Example text blah. 
+Example text blah. Example text blah. Example text blah. Example text blah. 
+Example text blah. Example text blah. 
+
+    ## Dependencies Title
+    Example text blah. Example text blah. Example text blah. Example text blah. 
+Example text blah. Example text blah. Example text blah. Example text blah. 
+Example text blah. Example text blah. Example text blah. Example text blah. 
+Example text blah. Example text blah. 
+
 # Installation procedure
 
 You can choose either to install a pre-compiled release of Pinocchio or just build it from source. 
