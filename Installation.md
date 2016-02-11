@@ -14,7 +14,8 @@ _robotpkg_ is a package manager tailored for robotics softwares. It greatly simp
 
 The software binaries of the packages managed by _robotpkg_ are directly available throw the Personal Package Archive (PPA) of _robotpkg_ for the Ubuntu LTS 12.04 and 14.04. You just need to add the _robotpkg_ PPA to your **sources.list** and typically use `sudo apt-get install robotpkg-` + _packagename_ to install a missing software and its dependencies. Below, we recall the steps to first add the _robotpkg_ PPA and then install Pinocchio.
 
-If you have never added _robotpkg_ as a softwares repository, please follow first the instruction from 1 to 4. Otherwise, go directly to instruction 5.
+#### Add _robotpkg_ PPA
+If you have never added _robotpkg_ as a softwares repository, please follow first the instructions from 1 to 4. Otherwise, go directly to instruction 5.
 
 1.Check your distribution codename in a terminal with the following command:
 
@@ -38,9 +39,25 @@ You may need to change **precise** according to your current distribution codena
 
     apt-get update
 
+#### Install Pinocchio
+
+5.The installation of Pinocchio and its dependencies is made throw the line:
+
+    sudo apt-get install robotpkg-pinocchio
+
+#### Configure environment variables
+
+All the packages will be installed in the /opt/openrobots directory. To make use of installed libraries and programs, you must need to configure your PATH, PKG_CONFIG_PATH, PYTHONPATH and other similar environment variables to point inside this directory. For instance:
+
+    export PATH=/opt/openrobots:$PATH
+    export PKG_CONFIG_PATH =/opt/openrobots/lib/pkgconfig:$PKG_CONFIG_PATH
+    export PYTHONPATH =/opt/openrobots/lib/python2.7/site-packages:$PYTHONPATH
+
 ### Other distributions
 
-Please follow the installation procedure of robotpkg http://robotpkg.openrobots.org/install.html and its related work in progress (wip) repository http://robotpkg.openrobots.org/robotpkg-wip.html. The Pinocchio library is located in wip/pinocchio.
+#### Installation of _robotpkg_
+
+_robotpkg_ can be easily installed as a package manager on any distribution. Please follow the installation procedure of robotpkg http://robotpkg.openrobots.org/install.html and its related work in progress (wip) repository http://robotpkg.openrobots.org/robotpkg-wip.html. The Pinocchio library is located in wip/pinocchio.
 
 
 
