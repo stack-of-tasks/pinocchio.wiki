@@ -4,7 +4,7 @@ You can choose either to install a pre-compiled release of Pinocchio or just bui
 
 ## Linux
 
-For Linux system, Pinocchio uses the _robotpkg_ framework (http://robotpkg.openrobots.org) to package the release version and solve the dependencies. 
+For Linux system, Pinocchio uses the _robotpkg_ framework (http://robotpkg.openrobots.org) to package the release versions and to resolve the dependencies. 
 
 ### What is _robotpkg_ ?
 
