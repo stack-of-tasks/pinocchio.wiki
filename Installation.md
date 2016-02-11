@@ -57,9 +57,17 @@ All the packages will be installed in the /opt/openrobots directory. To make use
 
 #### Installation of _robotpkg_
 
-_robotpkg_ can be easily installed as a package manager on any distribution. Please follow the installation procedure of robotpkg http://robotpkg.openrobots.org/install.html and its related work in progress (wip) repository http://robotpkg.openrobots.org/robotpkg-wip.html. The Pinocchio library is located in wip/pinocchio.
+_robotpkg_ can be easily installed as a package manager on any distribution. Please follow the installation procedure of robotpkg http://robotpkg.openrobots.org/install.html.
 
+#### Installation of _robotpkg-wip_
 
+Pinocchio belongs to the work in progress repository of _robotpkg_. Please follow the instruction on how to clone _robotpkg-wip_ into _robotpkg_ http://robotpkg.openrobots.org/robotpkg-wip.html.
+
+#### Installation of Pinocchio
+
+Assuming that you have cloned _robotpkg_ in $HOME and _robotpkg-wip_ in $HOME/robotpkg, you can directly move to the wip directory with `cd $HOME/robotpkg/wip`. From here, `make update` will try to build and install the latest release of Pinocchio and its dependencies in **/opt/openrobots**.
+
+The last thing you should do is [configure the environment variables](#configure-environment-variables).
 
 
 ***
