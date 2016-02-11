@@ -4,7 +4,7 @@ You can choose either to install a pre-compiled release of Pinocchio or just bui
 
 ## Linux
 
-For Linux system, Pinocchio uses the _robotpkg_ framework (http://robotpkg.openrobots.org) to install the release version and solve the dependencies. 
+For Linux system, Pinocchio uses the _robotpkg_ framework (http://robotpkg.openrobots.org) to package the release version and solve the dependencies. 
 
 ### What is _robotpkg_ ?
 
@@ -53,27 +53,39 @@ All the packages will be installed in the /opt/openrobots directory. To make use
     export PKG_CONFIG_PATH =/opt/openrobots/lib/pkgconfig:$PKG_CONFIG_PATH
     export PYTHONPATH =/opt/openrobots/lib/python2.7/site-packages:$PYTHONPATH
 
+You may directly add those three lines to your $HOME/.bashrc for a persistent configuration.
+
 ### Other distributions
 
-#### Installation of _robotpkg_
+For the other distributions, the easiest way to get Pinocchio is to install _robotpkg_ and let it manage the Pinocchio installation (see [From _robotpkg_](#from-robotpkg) for the instructions).
 
-_robotpkg_ can be easily installed as a package manager on any distribution. Please follow the installation procedure of robotpkg http://robotpkg.openrobots.org/install.html.
+***
+## Mac OS X
 
-#### Installation of _robotpkg-wip_
+Currently, we do not yet support an automatic installation from a package manager. This feature will be available soon from the [_brew_](http://brew.sh) package manager. 
+
+An alternative solution is to install Pinocchio with _robotpkg_ (see [From _robotpkg_](#from-robotpkg) section for further details).
+
+
+***
+## From _robotpkg_
+
+_robotpkg_ is a package manager tailored for robotics softwares. It greatly simplifies the release of new versions along with the management of their dependencies.
+
+### Installation of _robotpkg_
+
+_robotpkg_ can be easily installed as a package manager on any Unix platform. Please follow the installation procedure of robotpkg http://robotpkg.openrobots.org/install.html.
+
+### Clone of _robotpkg-wip_
 
 Pinocchio belongs to the work in progress repository of _robotpkg_. Please follow the instruction on how to clone _robotpkg-wip_ into _robotpkg_ http://robotpkg.openrobots.org/robotpkg-wip.html.
 
-#### Installation of Pinocchio
+### Installation of Pinocchio
 
 Assuming that you have cloned _robotpkg_ in $HOME and _robotpkg-wip_ in $HOME/robotpkg, you can directly move to the wip directory with `cd $HOME/robotpkg/wip`. From here, `make update` will try to build and install the latest release of Pinocchio and its dependencies in **/opt/openrobots**.
 
 The last thing you should do is [configure the environment variables](#configure-environment-variables).
 
-
-***
-## Mac OS X
-
-Currently, we do not yet support an automatic installation from a package manager. This feature will be available soon from _brew_ (http://brew.sh). To install Pinocchio, please refer to the install [from source](#from-source) section.
 
 ***
 ## From source
