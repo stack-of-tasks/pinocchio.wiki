@@ -39,7 +39,7 @@ You may need to change **precise** according to your current distribution codena
 
 4.You need to run at least once `apt-get update` to fetch the package descriptions:
 
-    apt-get update
+    sudo apt-get update
 
 #### Install Pinocchio
 
