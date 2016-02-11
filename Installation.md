@@ -1,6 +1,11 @@
 # Installation procedure
 
-You can choose either to install a pre-compiled release of Pinocchio or just build it directly from source. 
+You can choose either to install a pre-compiled release of Pinocchio or just build it directly from source. Here is a list of supported installation methods:
+
++ [Linux](#linux)
++ [Mac OS X](#mac-os-x)
++ [Build with _robotpkg_](#build-with-robotpkg)
++ [Build from source](#from-source)
 
 ## Linux
 
@@ -70,7 +75,7 @@ An alternative solution is to install Pinocchio with _robotpkg_ (see [From _robo
 
 
 ***
-## From _robotpkg_
+## Build with _robotpkg_
 
 _robotpkg_ is a package manager tailored for robotics softwares. It greatly simplifies the release of new versions along with the management of their dependencies.
 
@@ -93,3 +98,47 @@ The last thing you should do is [configure the environment variables](#configure
 ## From source
 
 This solution is the best choice if you want to work with the development version of Pinocchio or to contribute to the project with your fixes and improvements.
+
+### Dependencies
+
+Pinocchio has only few required dependencies and some optional ones which add more features, making Pinocchio a versatile framework.
+
+Required dependencies:
++ [Eigen3](http://eigen.tuxfamily.org/index.php?title=Main_Page) for linear algebra. Version >= 3.0.5
++ [Boost](http://www.boost.org) with components _filesystem_, _unit_test_framework_. Version >= 1.34
+
+Optional dependencies:
++ [Boost](http://www.boost.org) with component python. Version >= 1.34. Required for the python bindings.
++ [EigenPy](https://github.com/stack-of-tasks/eigenpy) An efficient binding between Numpy and Eigen using boost::python. Version >= 1.3.0. Required for the python bindings.
++ [FCL] (https://github.com/humanoid-path-planner/hpp-fcl) the Fast Collision Library. Version >= 0.3. Useful for collision detections.
++ [ASSIMP](https://github.com/assimp/assimp) for the reading of mesh files. Version >= 3.0.0. 
++ [urdfdom](https://github.com/ros/urdfdom) for the reading of URDF models. Version >= 0.2.10.
+
+### Installation
+
+1.Clone the git repository:
+
+    git clone --recursive https://github.com/stack-of-tasks/pinocchio
+
+2.Switch between the master or the devel branch:
+
+    git checkout master
+_or_
+
+    git checkout devel
+
+3.Move to pinocchio, create the build directory and move there:
+
+    cd pinocchio && mkdir build && cd build
+
+4.Source with cmake with Release mode and set your desired installation directory:
+
+    cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local
+
+5.Build the application:
+
+    make -j4
+
+6.Install pinocchio:
+
+    make install
