@@ -90,4 +90,4 @@ The last thing you should do is [configure the environment variables](#configure
 ***
 ## From source
 
-This solution enables one to install the current development version of Pinocchio. It is also the easy way to contribute to Pinocchio with your fixes and improvements.
+This solution is the best choice if you want to work with the development version of Pinocchio or to contribute to the project with your fixes and improvements.
