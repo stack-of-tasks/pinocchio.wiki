@@ -1,19 +1,3 @@
-# Contents
-- [Specification](#specification) 
-- [Dependencies Title](#dependencies-title) 
-
-## Specification
-Example text blah. Example text blah. Example text blah. Example text blah. 
-Example text blah. Example text blah. Example text blah. Example text blah. 
-Example text blah. Example text blah. Example text blah. Example text blah. 
-Example text blah. Example text blah. 
-
-## Dependencies Title
-Example text blah. Example text blah. Example text blah. Example text blah. 
-Example text blah. Example text blah. Example text blah. Example text blah. 
-Example text blah. Example text blah. Example text blah. Example text blah. 
-Example text blah. Example text blah. 
-
 # Installation procedure
 
 You can choose either to install a pre-compiled release of Pinocchio or just build it from source. 
@@ -28,4 +12,4 @@ Currently, we do not yet support an automatic installation from a package manage
 
 ## From source
 
-This solution enables one to install the current development version of Pinocchio. It is also the easy way to contribute to Pinocchio with your fixes or improvements.
+This solution enables one to install the current development version of Pinocchio. It is also the easy way to contribute to Pinocchio with your fixes and improvements.
