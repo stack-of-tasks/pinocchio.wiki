@@ -15,7 +15,9 @@ _robotpkg_ is a package manager tailored for robotics softwares. It greatly simp
 The software binaries of the packages managed by _robotpkg_ are directly available throw the Personal Package Archive (PPA) of _robotpkg_ for the Ubuntu LTS 12.04 and 14.04. You just need to add the _robotpkg_ PPA to your **sources.list** and typically use `sudo apt-get install robotpkg-` + _packagename_ to install a missing software and its dependencies. Below, we recall the steps to first add the _robotpkg_ PPA and then install Pinocchio.
 
 #### Add _robotpkg_ PPA
-If you have never added _robotpkg_ as a softwares repository, please follow first the instructions from 1 to 4. Otherwise, go directly to instruction 5.
+If you have never added _robotpkg_ as a softwares repository, please follow first the instructions from 1 to 4. Otherwise, go directly to instruction 5. 
+Those instructions are similar to the installation procedures presented in http://robotpkg.openrobots.org/debian.html.
+
 
 1.Check your distribution codename in a terminal with the following command:
 
