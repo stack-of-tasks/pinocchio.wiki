@@ -19,7 +19,7 @@ If you have never added _robotpkg_ as a softwares repository, please follow firs
 
 1.Check your distribution codename in a terminal with the following command:
 
-    % lsb_release -c <br/>
+    % lsb_release -c
     Codename:       precise
 
 2.Add _robotpkg_ as source repository to _apt_:
