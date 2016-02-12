@@ -111,7 +111,7 @@ Optional dependencies:
 + [Boost](http://www.boost.org) with component python. Version >= 1.34. Required for the python bindings.
 + [EigenPy](https://github.com/stack-of-tasks/eigenpy) An efficient binding between Numpy and Eigen using boost::python. Version >= 1.3.0. Required for the python bindings.
 + [FCL] (https://github.com/humanoid-path-planner/hpp-fcl) the Fast Collision Library. Version >= 0.3. Useful for collision detections.
-+ [ASSIMP](https://github.com/assimp/assimp) for the reading of mesh files. Version >= 3.0.0. 
++ [assimp](https://github.com/assimp/assimp) for the reading of raw mesh files. Version >= 3.0.0. 
 + [urdfdom](https://github.com/ros/urdfdom) for the reading of URDF models. Version >= 0.2.10.
 
 ### Installation
