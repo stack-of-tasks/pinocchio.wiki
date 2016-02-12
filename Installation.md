@@ -56,7 +56,7 @@ You may need to change **precise** according to your current distribution codena
 
 All the packages will be installed in the /opt/openrobots directory. To make use of installed libraries and programs, you must need to configure your PATH, PKG_CONFIG_PATH, PYTHONPATH and other similar environment variables to point inside this directory. For instance:
 
-    export PATH=/opt/openrobots:$PATH
+    export PATH=/opt/openrobots/bin:$PATH
     export PKG_CONFIG_PATH =/opt/openrobots/lib/pkgconfig:$PKG_CONFIG_PATH
     export PYTHONPATH =/opt/openrobots/lib/python2.7/site-packages:$PYTHONPATH
 
@@ -142,3 +142,13 @@ _or_
 6.Install pinocchio:
 
     make install
+
+### Configure environment variables
+
+All the packages will be installed in the CMAKE_INSTALL_PREFIX path, setting by default to point to /usr/local. To make use of installed libraries and programs, you must need to configure your PATH, PKG_CONFIG_PATH, PYTHONPATH and other similar environment variables to point inside this directory. For instance:
+
+    export PATH=/usr/local/bin:$PATH
+    export PKG_CONFIG_PATH =/usr/local/lib/pkgconfig:$PKG_CONFIG_PATH
+    export PYTHONPATH =/usr/local/lib/python2.7/site-packages:$PYTHONPATH
+
+You may directly add those three lines to your $HOME/.bashrc for a persistent configuration.
