@@ -61,7 +61,7 @@ All the packages will be installed in the /opt/openrobots directory. To make use
     export LD_LIBRARY_PATH=/opt/openrobots/lib:$LD_LIBRARY_PATH
     export PYTHONPATH=/opt/openrobots/lib/python2.7/site-packages:$PYTHONPATH
 
-You may directly add those three lines to your $HOME/.bashrc for a persistent configuration.
+You may directly add those lines to your $HOME/.bashrc for a persistent configuration.
 
 ### Other distributions
 
@@ -153,4 +153,4 @@ All the packages will be installed in the CMAKE_INSTALL_PREFIX path, setting by 
     export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
     export PYTHONPATH =/usr/local/lib/python2.7/site-packages:$PYTHONPATH
 
-You may directly add those three lines to your $HOME/.bashrc for a persistent configuration.
+You may directly add those lines to your $HOME/.bashrc for a persistent configuration.
