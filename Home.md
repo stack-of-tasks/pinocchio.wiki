@@ -6,7 +6,7 @@ The mathematical formulations rely on the spatial algebra proposed by Feathersto
 
 The model can be defined throw URDF, Lua file formats or directly in C++ or Python.
 
-Pinocchio comes along with a Python binding allowing an efficient way to prototype your algorithms.
+Pinocchio provides a Python binding allowing an efficient way to prototype your algorithms.
 
 Installation
 ============
