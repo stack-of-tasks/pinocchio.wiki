@@ -27,12 +27,12 @@ Those instructions are similar to the installation procedures presented in http:
 1.Check your distribution codename in a terminal with the following command:
 
     % lsb_release -c
-    Codename:       precise
+    Codename:       trusty
 
 2.Add _robotpkg_ as source repository to _apt_:
 
     % sudo tee /etc/apt/sources.list.d/robotpkg.list <<EOF
-    deb http://robotpkg.openrobots.org/packages/debian precise robotpkg
+    deb http://robotpkg.openrobots.org/packages/debian trusty robotpkg
     EOF
 
 You may need to change **precise** according to your current distribution codename.
