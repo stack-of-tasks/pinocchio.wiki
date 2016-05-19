@@ -63,6 +63,10 @@ All the packages will be installed in the /opt/openrobots directory. To make use
 
 You may directly add those lines to your $HOME/.bashrc for a persistent configuration.
 
+### Ubuntu 16.04
+
+Unfortunately, Ubuntu 16.04 comes with the Eigen development version 3.2.92 which includes several changes in the API and are not yet compatible with the current Pinocchio version. We recommend you to install first the last release version of Eigen (available at http://eigen.tuxfamily.org/index.php?title=Main_Page). And finally follows the standard installation procedure.
+
 ### Other distributions
 
 For the other distributions, the easiest way to get Pinocchio is to install _robotpkg_ and let it manage the Pinocchio installation (see [From _robotpkg_](#from-robotpkg) for the instructions).
