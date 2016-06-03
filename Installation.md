@@ -35,7 +35,7 @@ Those instructions are similar to the installation procedures presented in http:
     deb [arch=amd64] http://robotpkg.openrobots.org/packages/debian/pub/dists trusty robotpkg
     EOF
 
-You may need to change **precise** according to your current distribution codename.
+You may need to change **trusty** according to your current distribution codename.
 
 3.Register the authentication certificate of _robotpkg_:
 
@@ -76,7 +76,7 @@ For the other distributions, the easiest way to get Pinocchio is to install _rob
 
 Currently, we do not yet support an automatic installation from a package manager. This feature will be available soon from the [_brew_](http://brew.sh) package manager. 
 
-An alternative solution is to install Pinocchio with _robotpkg_ (see [From _robotpkg_](#from-robotpkg) section for further details).
+An alternative solution is to install Pinocchio either with _robotpkg_ (see [From _robotpkg_](#from-robotpkg) section for further details) or directly from sources (see [From source](#from-source) section).
 
 
 ***
@@ -110,7 +110,7 @@ Pinocchio has only few required dependencies and some optional ones which add mo
 
 Required dependencies:
 + [Eigen3](http://eigen.tuxfamily.org/index.php?title=Main_Page) for linear algebra. Version >= 3.0.5
-+ [Boost](http://www.boost.org) with components _filesystem_, _unit_test_framework_. Version >= 1.34
++ [Boost](http://www.boost.org) with components _filesystem_, _unit_test_framework_ and _system_. Version >= 1.34
 
 Optional dependencies:
 + [Boost](http://www.boost.org) with component _python_. Version >= 1.34. Required for the python bindings.
