@@ -70,6 +70,7 @@ Unfortunately, Ubuntu 16.04 comes with the Eigen development version 3.2.92 whic
 For the other distributions, the easiest way to get Pinocchio is to install _robotpkg_ and let it manage the Pinocchio installation (see [From _robotpkg_](#build-with-robotpkg) for the instructions).
 
 ***
+
 ## Mac OS X
 
 Currently, we do not yet support an automatic installation from a package manager. This feature will be available soon from the [_brew_](http://brew.sh) package manager. 
@@ -78,6 +79,7 @@ An alternative solution is to install Pinocchio either with _robotpkg_ (see [Fro
 
 
 ***
+
 ## Build with _robotpkg_
 
 _robotpkg_ is a package manager tailored for robotics softwares. It greatly simplifies the release of new versions along with the management of their dependencies.
@@ -98,6 +100,7 @@ The last thing you should do is [configure the environment variables](#configure
 
 
 ***
+
 ## From source
 
 This solution is the best choice if you want to work with the development version of Pinocchio or to contribute to the project with your fixes and improvements.
