@@ -86,11 +86,11 @@ _robotpkg_ is a package manager tailored for robotics softwares. It greatly simp
 
 ### Installation of _robotpkg_
 
-_robotpkg_ can be easily installed as a package manager on any Unix and BSD platforms. Please follow the installation procedure of robotpkg http://robotpkg.openrobots.org/install.html.
+_robotpkg_ can be easily installed as a package manager on any Unix and BSD platforms. Please follow the installation procedure of robotpkg [http://robotpkg.openrobots.org/install.html](http://robotpkg.openrobots.org/install.html).
 
 ### Clone of _robotpkg-wip_
 
-Pinocchio belongs to the work in progress (WIP) repository of _robotpkg_. Please follow the instruction on how to clone _robotpkg-wip_ into _robotpkg_ http://robotpkg.openrobots.org/robotpkg-wip.html.
+Pinocchio belongs to the work in progress (WIP) repository of _robotpkg_. Please follow the instruction on how to clone _robotpkg-wip_ into _robotpkg_ [http://robotpkg.openrobots.org/robotpkg-wip.html](http://robotpkg.openrobots.org/robotpkg-wip.html).
 
 ### Installation of Pinocchio
 
