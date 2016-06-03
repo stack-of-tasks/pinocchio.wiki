@@ -69,7 +69,7 @@ Unfortunately, Ubuntu 16.04 comes with the Eigen development version 3.2.92 whic
 
 ### Other distributions
 
-For the other distributions, the easiest way to get Pinocchio is to install _robotpkg_ and let it manage the Pinocchio installation (see [From _robotpkg_](#from-robotpkg) for the instructions).
+For the other distributions, the easiest way to get Pinocchio is to install _robotpkg_ and let it manage the Pinocchio installation (see [From _robotpkg_](#build-with-robotpkg) for the instructions).
 
 ***
 ## Mac OS X
@@ -86,11 +86,11 @@ _robotpkg_ is a package manager tailored for robotics softwares. It greatly simp
 
 ### Installation of _robotpkg_
 
-_robotpkg_ can be easily installed as a package manager on any Unix platform. Please follow the installation procedure of robotpkg http://robotpkg.openrobots.org/install.html.
+_robotpkg_ can be easily installed as a package manager on any Unix and BSD platforms. Please follow the installation procedure of robotpkg http://robotpkg.openrobots.org/install.html.
 
 ### Clone of _robotpkg-wip_
 
-Pinocchio belongs to the work in progress repository of _robotpkg_. Please follow the instruction on how to clone _robotpkg-wip_ into _robotpkg_ http://robotpkg.openrobots.org/robotpkg-wip.html.
+Pinocchio belongs to the work in progress (WIP) repository of _robotpkg_. Please follow the instruction on how to clone _robotpkg-wip_ into _robotpkg_ http://robotpkg.openrobots.org/robotpkg-wip.html.
 
 ### Installation of Pinocchio
 
@@ -115,7 +115,7 @@ Required dependencies:
 Optional dependencies:
 + [Boost](http://www.boost.org) with component _python_. Version >= 1.34. Required for the python bindings.
 + [EigenPy](https://github.com/stack-of-tasks/eigenpy) An efficient binding between Numpy and Eigen using boost::python. Version >= 1.3.0. Required for the python bindings.
-+ [FCL] (https://github.com/humanoid-path-planner/hpp-fcl) the Fast Collision Library. Version >= 0.3. Useful for collision detections.
++ [FCL] (https://github.com/humanoid-path-planner/hpp-fcl) the Fast Collision Library. Version >= 0.4.1. Useful for collision detections.
 + [assimp](https://github.com/assimp/assimp) for the reading of raw mesh files. Version >= 3.0.0. 
 + [urdfdom](https://github.com/ros/urdfdom) for the reading of URDF models. Version >= 0.2.10.
 
