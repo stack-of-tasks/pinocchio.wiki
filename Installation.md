@@ -26,18 +26,18 @@ Those instructions are similar to the installation procedures presented in http:
 
 1.Check your distribution codename in a terminal with the following command:
 
-    % lsb_release -c
+    lsb_release -c
     Codename:       trusty
 
 2.Add _robotpkg_ as source repository to _apt_:
 
-    % sudo echo "deb [arch=amd64] http://robotpkg.openrobots.org/packages/debian/pub/dists trusty robotpkg" >> /etc/apt/sources.list.d/robotpkg.list
+    sudo echo "deb [arch=amd64] http://robotpkg.openrobots.org/packages/debian/pub/dists trusty robotpkg" >> /etc/apt/sources.list.d/robotpkg.list
 
 You may need to change **trusty** according to your current distribution codename.
 
 3.Register the authentication certificate of _robotpkg_:
 
-    % curl http://robotpkg.openrobots.org/packages/debian/robotpkg.key |
+    curl http://robotpkg.openrobots.org/packages/debian/robotpkg.key |
     sudo apt-key add -
 
 4.You need to run at least once `apt-get update` to fetch the package descriptions:
