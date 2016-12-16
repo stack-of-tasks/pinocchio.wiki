@@ -15,9 +15,9 @@ For Linux system, Pinocchio uses the _robotpkg_ framework (http://robotpkg.openr
 
 _robotpkg_ is a package manager tailored for robotics softwares. It greatly simplifies the release of new versions along with the management of their dependencies.
 
-### Ubuntu 12.04 and 14.04
+### Ubuntu LTS 12.04, 14.04 and 16.04
 
-The software binaries of the packages managed by _robotpkg_ are directly available throw the Personal Package Archive (PPA) of _robotpkg_ for the Ubuntu LTS 12.04 and 14.04. You just need to add the _robotpkg_ PPA to your **sources.list** and typically use `sudo apt-get install robotpkg-` + _packagename_ to install a missing software and its dependencies. Below, we recall the steps to first add the _robotpkg_ PPA and then install Pinocchio.
+The software binaries of the packages managed by _robotpkg_ are directly available throw the Personal Package Archive (PPA) of _robotpkg_ for the Ubuntu LTS 12.04, 14.04 and 16.04. You just need to add the _robotpkg_ PPA to your **sources.list** and typically use `sudo apt-get install robotpkg-` + _packagename_ to install a missing software and its dependencies. Below, we recall the steps to first add the _robotpkg_ PPA and then install Pinocchio.
 
 #### Add _robotpkg_ PPA
 If you have never added _robotpkg_ as a softwares repository, please follow first the instructions from 1 to 4. Otherwise, go directly to instruction 5. 
@@ -45,6 +45,10 @@ You may need to change **trusty** according to your current distribution codenam
     sudo apt-get update
 
 #### Install Pinocchio
+
+5.Robotpkg packaging does not install by default the system dependencies. You must first install them with the following command:
+
+    sudo apt-get install python-numpy libboost-python-dev liburdfdom-dev libboost-filesystem-dev libassimp-dev
 
 5.The installation of Pinocchio and its dependencies is made throw the line:
 
