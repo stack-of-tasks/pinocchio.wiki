@@ -50,7 +50,7 @@ You may need to change **trusty** according to your current distribution codenam
 
     sudo apt-get install python-numpy libboost-python-dev liburdfdom-dev libboost-filesystem-dev libassimp-dev
 
-5.The installation of Pinocchio and its dependencies is made throw the line:
+6.The installation of Pinocchio and its dependencies is made throw the line:
 
     sudo apt-get install robotpkg-pinocchio
 
