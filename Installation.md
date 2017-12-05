@@ -73,7 +73,12 @@ For the other distributions, the easiest way to get Pinocchio is to install _rob
 
 ## Mac OS X
 
-Currently, we do not yet support an automatic installation from a package manager. This feature will be available soon from the [_brew_](http://brew.sh) package manager. 
+We support the installation of Pinocchio through the [Homebrew package manager](https://brew.sh/). It is sufficient to write in Terminal:
+
+    brew tap jcarpent/homebrew-gepetto
+    brew install pinocchio
+
+It will install all the missing dependencies and Pinocchio.
 
 An alternative solution is to install Pinocchio either with _robotpkg_ (see [From _robotpkg_](#from-robotpkg) section for further details) or directly from sources (see [From source](#from-source) section).
 
