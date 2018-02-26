@@ -15,9 +15,9 @@ For Linux system, Pinocchio uses the _robotpkg_ framework (http://robotpkg.openr
 
 _robotpkg_ is a package manager tailored for robotics softwares. It greatly simplifies the release of new versions along with the management of their dependencies.
 
-### Ubuntu LTS 12.04, 14.04 and 16.04
+### Ubuntu LTS 12.04, 14.04, 16.04 and later
 
-The software binaries of the packages managed by _robotpkg_ are directly available throw the Personal Package Archive (PPA) of _robotpkg_ for the Ubuntu LTS 12.04, 14.04 and 16.04. You just need to add the _robotpkg_ PPA to your **sources.list** and typically use `sudo apt-get install robotpkg-` + _packagename_ to install a missing software and its dependencies. Below, we recall the steps to first add the _robotpkg_ PPA and then install Pinocchio.
+The software binaries of the packages managed by _robotpkg_ are directly available throw the Personal Package Archive (PPA) of _robotpkg_ for the Ubuntu LTS 12.04, 14.04, 16.04 and later. You just need to add the _robotpkg_ PPA to your **sources.list** and typically use `sudo apt-get install robotpkg-` + _packagename_ to install a missing software and its dependencies. Below, we recall the steps to first add the _robotpkg_ PPA and then install Pinocchio.
 
 #### Add _robotpkg_ PPA
 If you have never added _robotpkg_ as a softwares repository, please follow first the instructions from 1 to 4. Otherwise, go directly to instruction 5. 
@@ -75,10 +75,10 @@ For the other distributions, the easiest way to get Pinocchio is to install _rob
 
 We support the installation of Pinocchio through the [Homebrew package manager](https://brew.sh/). It is sufficient to write in Terminal:
 
-    brew tap jcarpent/homebrew-gepetto
+    brew tap gepetto/homebrew-gepetto
     brew install pinocchio
 
-It will install all the missing dependencies and Pinocchio.
+It will install all the missing dependencies together with Pinocchio.
 
 An alternative solution is to install Pinocchio either with _robotpkg_ (see [From _robotpkg_](#from-robotpkg) section for further details) or directly from sources (see [From source](#from-source) section).
 
