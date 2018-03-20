@@ -47,13 +47,11 @@ You may need to change **trusty** according to your current distribution codenam
 
 #### Install Pinocchio
 
-5.Robotpkg packaging does not install by default the system dependencies. You must first install them with the following command:
-
-    sudo apt-get install python-numpy libboost-python-dev liburdfdom-dev libboost-filesystem-dev libassimp-dev
-
-6.The installation of Pinocchio and its dependencies is made throw the line:
+5.The installation of Pinocchio and its dependencies is made throw the line:
 
     sudo apt-get install robotpkg-pinocchio
+
+It will install all the systems and additional required dependences. 
 
 #### Configure environment variables
 
