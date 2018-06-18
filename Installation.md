@@ -53,6 +53,11 @@ You may need to change **trusty** according to your current distribution codenam
 
 It will install all the systems and additional required dependences. 
 
+If you want to install the python bindings as well, use:
+
+    sudo apt-get install robotpkg-py27-pinocchio robotpkg-py34-pinocchio
+
+
 #### Configure environment variables
 
 All the packages will be installed in the /opt/openrobots directory. To make use of installed libraries and programs, you must need to configure your PATH, PKG_CONFIG_PATH, PYTHONPATH and other similar environment variables to point inside this directory. For instance:
