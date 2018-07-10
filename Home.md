@@ -11,7 +11,7 @@ Pinocchio provides a Python binding allowing an efficient way to prototype your 
 Installation
 ============
 
-Pinocchio can be easily installed on Linux platforms (Ubuntu LTS 12.04, 14.04 and 16.04, Debian, Fedora), on Unix Platforms (BSD) and on Mac OS X. Please refer to https://github.com/stack-of-tasks/pinocchio/wiki/installation for installation procedures.
+Pinocchio can be easily installed on Linux platforms (Ubuntu LTS 12.04, 14.04, 16.04 and 18.04, Debian, Fedora), on Unix Platforms (BSD) and on Mac OS X. Please refer to https://github.com/stack-of-tasks/pinocchio/wiki/installation for installation procedures.
 
 Performances
 ============
@@ -22,4 +22,4 @@ See https://github.com/stack-of-tasks/pinocchio/wiki/Performances for more detai
 Continuous integration
 ======================
 Pinocchio uses Travis to test and validate the modifications.
-The system is currently validated on 12.04 LTS, 14.04 LTS, 16.04 LTS and Mac OS X 10.8 and later.
+The system is currently validated on 12.04 LTS, 14.04 LTS, 16.04 LTS, 18.04 LTS and Mac OS X 10.8 and later.
