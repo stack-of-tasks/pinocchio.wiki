@@ -11,7 +11,7 @@ The model can be defined throw URDF, Lua file formats or directly in C++ or Pyth
 Installation
 ============
 
-**Pinocchio** can be easily installed on Linux platforms (Ubuntu LTS 12.04, 14.04, 16.04 and 18.04, Debian, Fedora), on Unix Platforms (BSD) and on Mac OS X. Please refer to https://stack-of-tasks.github.io/pinocchio/download.html for installation procedures.
+**Pinocchio** can be easily installed on Linux platforms (Ubuntu LTS 12.04, 14.04, 16.04 and 18.04, Debian, Fedora), on Unix Platforms (BSD) and on Mac OS X. Please refer to https://stack-of-tasks.github.io/pinocchio/download.html for the installation procedures.
 
 Performances
 ============
